@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CodeAssist Wireless Install</string>
+    <string name="intro">Installs the apps you Run in CodeAssist through Shizuku or this phone\'s Wireless debugging, the way a computer installs them over adb. Installs over adb need no prompt, and Android\'s developer verification lets them through. Set up either one below, then pick this app in CodeAssist: Settings, Build Runtime, Install with. Only CodeAssist can use it.</string>
+    <string name="open_codeassist">Open CodeAssist</string>
+
+    <string name="setup_shizuku_title">Shizuku</string>
+    <string name="setup_shizuku_not_installed">Shizuku is not installed. With Shizuku there is nothing to pair, and installs keep working when the Wi-Fi changes.</string>
+    <string name="setup_shizuku_not_running">Shizuku is installed but not running. Start it in the Shizuku app (again after each restart of the phone).</string>
+    <string name="setup_shizuku_too_old">This version of Shizuku is too old. Update it.</string>
+    <string name="setup_shizuku_needs_permission">Shizuku is running. Allow this app to use it.</string>
+    <string name="setup_shizuku_ready">Ready. Runs install through Shizuku.</string>
+    <string name="setup_shizuku_get">Get Shizuku</string>
+    <string name="setup_shizuku_open">Open Shizuku</string>
+
+    <string name="setup_wireless_title">Wireless debugging</string>
+    <string name="setup_wireless_intro">Pair once with this phone\'s Wireless debugging (Android 11 or later):</string>
+    <string name="setup_wireless_unsupported">Wireless debugging needs Android 11 or later. Use Shizuku on this phone.</string>
+    <string name="setup_wireless_paired">Paired. Runs install over Wireless debugging while it is on.</string>
+    <string name="setup_wireless_paired_off">Paired, but Wireless debugging is off now. Turn it on in Developer options before you Run (Android turns it off when the Wi-Fi changes or the phone restarts).</string>
+    <string name="setup_step_developer_options">Turn on Developer options: in About phone, tap Build number seven times.</string>
+    <string name="setup_step_wifi">Connect to Wi-Fi. Wireless debugging only runs on Wi-Fi.</string>
+    <string name="setup_step_notifications">Allow notifications: the pairing code is typed into one.</string>
+    <string name="setup_step_pair">Pair: in Developer options, turn on Wireless debugging, open it, and tap Pair device with pairing code. Type the six-digit code into this app\'s notification.</string>
+    <string name="setup_open_about_phone">Open About phone</string>
+    <string name="setup_open_wifi">Open Wi-Fi settings</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_start_pairing">Start pairing</string>
+    <string name="setup_pair_waiting">Waiting for the code. Open Wireless debugging, tap Pair device with pairing code, then type the code into the notification.</string>
+    <string name="setup_pair_pairing">Pairing…</string>
+    <string name="setup_pair_failed">Pairing did not work. Tap Start pairing to try again.</string>
+    <string name="setup_forget">Forget pairing</string>
+
+    <string name="run_receiving">Receiving %1$s…</string>
+    <string name="run_installing">Installing %1$s…</string>
+    <string name="run_needs_setup">To install %1$s, set up Shizuku or Wireless debugging. The install starts by itself once one is ready; Back cancels it.</string>
+</resources>
